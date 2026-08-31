@@ -28,7 +28,7 @@
     />
   </noscript>
 
-  <script type="module" crossorigin src="/aguia-guinchos/assets/index-DYErIa1k.js"></script>
+  <script type="module" crossorigin src="/aguia-guinchos/assets/index-DdWOP6el.js"></script>
   <link rel="stylesheet" crossorigin href="/aguia-guinchos/assets/index-CuSiEDLw.css">
 </head>
 <body>
@@ -287,27 +287,32 @@
           <span>Destino do veículo</span>
         </div>
 
-        <!-- Destino -->
-        <div id="group-destino">
-          <div class="form-group">
-            <div class="label-row">
-              <label for="input-cep-destino">CEP de destino</label>
-              <button type="button" class="link-toggle link-toggle--red" id="toggle-destino">Ainda não sei o destino</button>
-            </div>
-            <input type="text" id="input-cep-destino" name="cep-destino" placeholder="Ex: 12345-000" maxlength="9" inputmode="numeric" />
+        <!-- CEP destino -->
+        <div class="form-group" id="group-cep-destino">
+          <div class="label-row">
+            <label for="input-cep-destino">CEP de destino</label>
+            <button type="button" class="link-toggle" id="toggle-cep-destino">Não sei o CEP</button>
           </div>
-          <div class="form-group">
-            <label for="input-estabelecimento">Oficina / Concessionária <span class="label-optional">(opcional)</span></label>
-            <input type="text" id="input-estabelecimento" name="estabelecimento" placeholder="Ex: Oficina do João, Volkswagen Centro" />
+          <input type="text" id="input-cep-destino" name="cep-destino" placeholder="Ex: 12345-000" maxlength="9" inputmode="numeric" />
+        </div>
+
+        <!-- Endereço manual destino -->
+        <div class="form-group form-group--manual hidden" id="group-manual-destino">
+          <div class="label-row">
+            <label>Endereço de destino</label>
+            <button type="button" class="link-toggle" id="toggle-cep-destino-volta">Sei o CEP</button>
+          </div>
+          <div class="manual-fields">
+            <input type="text" id="input-rua-destino" name="rua-destino" placeholder="Rua / Avenida e número" />
+            <input type="text" id="input-bairro-destino" name="bairro-destino" placeholder="Bairro" />
+            <input type="text" id="input-cidade-destino" name="cidade-destino" placeholder="Cidade" />
           </div>
         </div>
 
-        <!-- Destino desativado -->
-        <div id="group-sem-destino" class="hidden">
-          <div class="sem-destino-box">
-            <span>📍 Sem destino definido</span>
-            <button type="button" class="link-toggle" id="toggle-com-destino">Definir destino</button>
-          </div>
+        <!-- Estabelecimento destino -->
+        <div class="form-group">
+          <label for="input-estabelecimento">Oficina / Loja / Concessionária <span class="label-optional">(opcional)</span></label>
+          <input type="text" id="input-estabelecimento" name="estabelecimento" placeholder="Ex: Oficina do João, Volkswagen Centro" />
         </div>
 
         <button type="submit" class="btn btn--enviar btn--lg" id="btn-enviar" disabled>
